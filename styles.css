@@ -361,3 +361,8 @@ footer{background:#e9e5d8;color:#6d6857}
 @media(max-width:800px){
  .hero{background:radial-gradient(ellipse at 50% 38%,#4b5334 0%,#39412a 52%,#2b3222 100%)}
 }
+
+
+/* Couple illustration in the wedding hero */
+.couple-illustration{display:block;width:min(100%,390px);max-height:430px;object-fit:contain;margin:20px auto 12px;filter:drop-shadow(0 14px 22px rgba(0,0,0,.22));}
+@media(max-width:800px){.couple-illustration{width:min(88vw,330px);max-height:360px;margin:18px auto 10px;}}
