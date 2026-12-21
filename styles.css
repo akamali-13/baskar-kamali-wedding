@@ -485,3 +485,70 @@ footer a{color:#e7c58c}
  .site-header nav{background:#101c30!important}
  .timeline-marker{box-shadow:0 0 0 6px #702d3d!important}
 }
+
+
+/* Compact mobile-first invitation layout */
+.section-wrap{padding:54px 30px}
+.section-heading{margin-bottom:25px}
+.shared-venue{margin:-4px auto 22px;padding:13px 16px}
+.event-timeline{gap:16px;padding:4px 0 8px}
+.timeline-card{padding:20px 26px}
+.timeline-card .timeline-note{margin:6px 0 0}
+.timeline-card h3{font-size:34px}
+.closing{padding:48px 24px}
+.travel-grid{gap:16px}
+.travel-card{padding:24px 20px}
+@media(max-width:800px){
+ .site-header{height:62px;padding:0 5%}
+ .hero{min-height:0;padding:42px 14px 34px}
+ .hero-content{padding:8px 6px}
+ .hero .eyebrow{font-size:7px;letter-spacing:2px}
+ .lotus{font-size:23px;margin:12px 0 4px}
+ .hero h1{font-size:clamp(52px,13vw,68px);line-height:.86;margin:12px 0}
+ .hero-subtitle{font-size:19px;max-width:300px}
+ .hero-rule{margin:15px auto 8px}
+ .date-line{font-size:25px;margin-bottom:8px}
+ .couple-illustration{width:min(58vw,220px);max-height:225px;margin:8px auto 8px}
+ .countdown{max-width:330px;margin:10px auto 0;padding:10px 9px;border-radius:15px}
+ .countdown-title{font-size:7px;margin:0 0 6px}
+ .countdown-unit strong{font-size:25px}
+ .countdown-unit span{font-size:6px}
+ .venue-line{font-size:7px;letter-spacing:1.2px;margin:12px auto 0;line-height:1.5}
+ .text-link{margin-top:10px}
+ .heritage-motifs{display:none}
+ .section-wrap{padding:38px 18px}
+ .section-heading{margin-bottom:18px}
+ .section-heading h2{font-size:38px;margin:6px 0}
+ .section-heading>p:last-child{font-size:11px;line-height:1.5;margin:8px auto;max-width:320px}
+ .shared-venue{margin:0 auto 15px;padding:10px 12px}
+ .shared-venue-name{font-size:20px}
+ .shared-venue-place{font-size:10px}
+ .shared-venue-link{margin-top:6px;font-size:10px}
+ .event-timeline{gap:12px;margin:0;padding:4px 0}
+ .event-timeline::before{left:16px;top:22px;bottom:22px}
+ .timeline-item{padding-left:43px}
+ .timeline-marker{width:34px;height:34px;left:0;top:18px;font-size:16px}
+ .timeline-card{padding:16px 17px;border-radius:6px 20px 6px 20px}
+ .timeline-card::before{inset:5px;border-radius:4px 15px 4px 15px}
+ .timeline-card .event-type{font-size:7px;letter-spacing:1px;margin-bottom:4px}
+ .timeline-card h3{font-size:29px;margin:0}
+ .timeline-time{font-size:19px}
+ .timeline-note{font-size:10px;line-height:1.4}
+ .travel.section-wrap{padding:38px 0 38px 18px}
+ .travel .section-heading{padding-right:18px}
+ .travel-grid{display:flex;overflow-x:auto;gap:12px;padding:3px 18px 12px 0;scroll-snap-type:x mandatory;scrollbar-width:thin}
+ .travel-card{flex:0 0 76%;max-width:280px;scroll-snap-align:start;padding:20px 17px;min-height:0}
+ .travel-card p{font-size:11px;line-height:1.5}
+ .travel-card a{font-size:10px}
+ .travel-note{padding:0 18px 0 0;font-size:9px;line-height:1.5}
+ .closing{padding:38px 18px}
+ .closing h2{font-size:36px;margin:8px 0}
+ .closing>p:not(.section-kicker){font-size:11px}
+ footer{padding:14px 18px;gap:6px;flex-direction:column;text-align:center;font-size:9px}
+}
+@media(max-width:380px){
+ .hero h1{font-size:50px}
+ .couple-illustration{width:min(55vw,195px);max-height:200px}
+ .timeline-card{padding:14px}
+ .travel-card{flex-basis:82%}
+}
