@@ -363,6 +363,12 @@ footer{background:#e9e5d8;color:#6d6857}
 }
 
 
-/* Couple illustration in the wedding hero */
-.couple-illustration{display:block;width:min(100%,390px);max-height:430px;object-fit:contain;margin:20px auto 12px;filter:drop-shadow(0 14px 22px rgba(0,0,0,.22));}
-@media(max-width:800px){.couple-illustration{width:min(88vw,330px);max-height:360px;margin:18px auto 10px;}}
+/* Couple illustration: centered, bounded, and responsive */
+.hero-content{width:min(100%,760px);}
+.couple-illustration{display:block;width:clamp(230px,34vw,360px);height:auto;max-width:100%;max-height:360px;object-fit:contain;object-position:center;margin:22px auto 16px;filter:drop-shadow(0 12px 18px rgba(0,0,0,.18));}
+@media(max-width:800px){
+  .hero{padding:64px 18px 58px;}
+  .hero-content{width:100%;max-width:520px;}
+  .couple-illustration{width:min(74vw,285px);height:auto;max-height:300px;margin:18px auto 14px;}
+}
+@media(max-width:420px){.couple-illustration{width:min(70vw,255px);max-height:270px;}}
