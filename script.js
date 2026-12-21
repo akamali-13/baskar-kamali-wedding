@@ -1,8 +1,17 @@
-document.getElementById("menuToggle").addEventListener("click", () => {
-  document.querySelector(".site-header nav").classList.toggle("open");
+const menuToggle=document.getElementById("menuToggle");
+const mainNav=document.querySelector(".site-header nav");
+menuToggle.setAttribute("aria-expanded","false");
+menuToggle.addEventListener("click",()=>{
+  const isOpen=mainNav.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded",String(isOpen));
+  menuToggle.setAttribute("aria-label",isOpen?"Close menu":"Open menu");
+  menuToggle.textContent=isOpen?"✕":"☰";
 });
-document.querySelectorAll(".site-header nav a").forEach(a => a.addEventListener("click", () => {
-  document.querySelector(".site-header nav").classList.remove("open");
+mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+  mainNav.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded","false");
+  menuToggle.setAttribute("aria-label","Open menu");
+  menuToggle.textContent="☰";
 }));
 
 
